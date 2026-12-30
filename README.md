@@ -1,33 +1,11 @@
 # System Design
 
-Personal approaches to designing scalable, distributed systems, documented as a study resource and engineering portfolio.
+Personal notes on system design interviews and distributed systems.
 
 ## Designs
 
-### Foundational
-
-| System | Key Concepts | Solution |
-| --- | --- | --- |
-
-### Product
-
-| System | Key Concepts | Solution |
-| --- | --- | --- |
-
-### Infrastructure
-
-| System | Key Concepts | Solution |
-| --- | --- | --- |
-
-### AI
-
-| System | Key Concepts | Solution |
-| --- | --- | --- |
+System design solutions live in [designs](designs/), one directory per system. Each solution can include a README and any supporting diagrams or implementation notes.
 
 ## Fundamentals
 
-Standalone explanations of distributed systems concepts will live in [fundamentals](fundamentals/). Topics may include consistent hashing, database sharding, caching, message queues, replication, and distributed transactions.
-
-## Design structure
-
-Each completed design lives in `designs/<category>/<system-name>/` and starts with a `README.md`. It covers the problem, requirements, estimates, interfaces, data model, architecture, detailed components, scaling, failure handling, and trade-offs. Add `diagrams/` or `implementation/` only when they help explain the design.
+Distributed systems concept notes live in [fundamentals](fundamentals/).
