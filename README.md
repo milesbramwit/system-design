@@ -8,6 +8,6 @@ Personal notes on system design interviews and distributed systems. These soluti
 
 ## Fundamentals
 
-- [Token bucket](fundamentals/token-bucket.md) — limits sustained traffic while allowing bursts.
-- [Atomic updates](fundamentals/atomic-updates.md) — keeps concurrent quota checks from consuming the same state.
-- [Data sharding](fundamentals/data-sharding.md) — distributes bucket state and request load across storage nodes.
+- [Consistent hashing](fundamentals/consistent-hashing.md) — distributes keys across servers while minimizing redistribution when nodes are added or removed.
+- [Caching](fundamentals/caching.md) — reduces latency and database load by storing frequently accessed data in a faster storage layer.
+- [Replication](fundamentals/replication.md) — improves availability and fault tolerance by maintaining copies of data across multiple servers.
