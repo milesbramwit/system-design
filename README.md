@@ -4,8 +4,10 @@ Personal notes on system design interviews and distributed systems. These soluti
 
 ## Designs
 
-System design solutions live in [designs](designs/), one directory per system. Each solution can include a README and any supporting diagrams or implementation notes.
+- [Rate limiter](designs/rate-limiter.md) — token bucket, atomic Redis updates, and sharding.
 
 ## Fundamentals
 
-Distributed systems concept notes live in [fundamentals](fundamentals/).
+- [Token bucket](fundamentals/token-bucket.md) — limits sustained traffic while allowing bursts.
+- [Atomic updates](fundamentals/atomic-updates.md) — keeps concurrent quota checks from consuming the same state.
+- [Data sharding](fundamentals/data-sharding.md) — distributes bucket state and request load across storage nodes.
